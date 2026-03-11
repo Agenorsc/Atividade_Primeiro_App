@@ -169,7 +169,7 @@ class _HomeState extends State<Home> {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                Icon(Icons.javascript, size: 80, color: color), //<= Olha ae, coloquei o Java no Drat... kkkkkkkkkkkkkkk :)
+                Icon(Icons.javascript, size: 80, color: color), //<= Olha ae, coloquei o Java no Dart... kkkkkkkkkkkkkkk :)
                 const SizedBox(width: 50),
                 Icon(Icons.html, size: 60, color: color),
               ],
