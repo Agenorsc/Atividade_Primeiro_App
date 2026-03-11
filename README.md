@@ -1,7 +1,7 @@
  Code Ease 
 
 Code Ease é uma idéia de aplicativo educacional focado na democratização do aprendizado de programação. Utilizando conceitos de **gamificação** (estilo Duolingo), a idéia do projeto busca reduzir a curva de aprendizado técnica através de uma interface lúdica e intuitiva.
-----Lembrando que esse repositório faz parte de uma tarefa, só vem como os códigos para a tela de login.-----
+----Lembrando que esse repositório faz parte de uma tarefa, só vem com os códigos para a tela de login.-----
 
  Sobre o Projeto
 Este projeto foi desenvolvido como parte da disciplina de Programação de Dispositivos Móveis (Engenharia - 4º Semestre). O objetivo principal foi criar uma tela de Login funcional que respeitasse princípios de UX (User Experience) voltados para aplicativos de entretenimento educativo.
